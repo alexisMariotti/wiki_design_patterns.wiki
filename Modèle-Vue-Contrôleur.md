@@ -1,10 +1,12 @@
+<img src="https://perso.telecom-paristech.fr/hudry/coursJava/interSwing/MVC.jpg" width="550"/>
+
 # Modèle vue contrôleur
 
 
 ## Problème
 
 On cherche à synchroniser les données stockées avec ce que l'utilisateur voit en fonction des requêtes qu'il déclenche par ses actions.
-On essai donc de produire quelque chose de rapide, avec une vitesse de communication optimale entre le [Modèle](#LeModèle), la [Vue](#LaVue), et le [Contrôleur](#LeContrôleur), pour que l'utilisateur ne se heurte pas a des problèmes de latence et autre.
+On essai donc de produire quelque chose de rapide, avec une vitesse de communication optimale entre le [Modèle](https://github.com/alexisMariotti/wiki_design_patterns/wiki/Mod%C3%A8le-Vue-Contr%C3%B4leur#le-contr%C3%B4leur), la [Vue](#LaVue), et le [Contrôleur](#LeContrôleur), pour que l'utilisateur ne se heurte pas a des problèmes de latence et autre.
 
 
 ## Solution
