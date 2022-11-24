@@ -5,7 +5,7 @@
 ## Problème
 
 On cherche à synchroniser les données stockées avec ce que l'utilisateur voit en fonction des requêtes qu'il déclenche à la suite de ses ses actions.
-On essai donc de produire quelque chose de rapide, avec une vitesse de communication optimale entre le [Modèle](https://github.com/alexisMariotti/wiki_design_patterns/wiki/Mod%C3%A8le-Vue-Contr%C3%B4leur#le-mod%C3%A8le), la [Vue](https://github.com/alexisMariotti/wiki_design_patterns/wiki/Mod%C3%A8le-Vue-Contr%C3%B4leur#la-vue), et le [Contrôleur](https://github.com/alexisMariotti/wiki_design_patterns/wiki/Mod%C3%A8le-Vue-Contr%C3%B4leur#le-contr%C3%B4leur), pour que l'utilisateur ne se heurte pas a des problèmes de latence et autre.
+On essaie donc de produire quelque chose de rapide, avec une vitesse de communication optimale entre le [Modèle](https://github.com/alexisMariotti/wiki_design_patterns/wiki/Mod%C3%A8le-Vue-Contr%C3%B4leur#le-mod%C3%A8le), la [Vue](https://github.com/alexisMariotti/wiki_design_patterns/wiki/Mod%C3%A8le-Vue-Contr%C3%B4leur#la-vue), et le [Contrôleur](https://github.com/alexisMariotti/wiki_design_patterns/wiki/Mod%C3%A8le-Vue-Contr%C3%B4leur#le-contr%C3%B4leur), pour que l'utilisateur ne se heurte pas a des problèmes de latence et autre.
 
 
 ## Solution
@@ -41,7 +41,7 @@ Il donne donc les ordres au modèle ou à la vue, c'est lui qui dirige dans l'Ap
 
 On crée une classe MesureLongueur qui a pour attribut un entier longueur en cm; et des fonctions getLongueurEnPouce(), getLongueurEnMiles(),c'est notre modèle.
 
-On crée une vue sur une page HTML qui comprend un champ de saisie, différent boutons auquel on associe une méthode post qui déclenche elle même une méthode java qui va convertir la valeur à l'aide des fonctions du modèle, en fonction du libellé du bouton cliqué(taille en Pouce, taille en miles).
+On crée une vue sur une page HTML qui comprend un champ de saisie, différents boutons auxquels on associe une méthode post qui déclenche elle même une méthode java qui va convertir la valeur à l'aide des fonctions du modèle, en fonction du libellé du bouton cliqué(taille en Pouce, taille en miles).
 
 Le déclencheur est donc la méthode doPost() ou doGet() et applique selon les cas une fonction du modèle.
 
