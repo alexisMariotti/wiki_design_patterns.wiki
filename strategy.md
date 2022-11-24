@@ -11,5 +11,3 @@ Mais à force d'**agrandir** mon programme, il va devenir **très lent et peu li
 De plus, cette manière de coder **viole le principe de responsabilité** unique (_le S de SOLID_). Ce principe stipule qu'une classe doit faire une seule chose à la fois, et bien la faire. 
 
 ## Solution
-
-![Uml strategie](./Images/strategy_pattern_uml_diagram.jpg)
