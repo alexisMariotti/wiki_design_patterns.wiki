@@ -7,8 +7,6 @@ couccousjh
 
 
 
-## [Strategy](https://github.com/alexisMariotti/wiki_design_patterns/wiki/strategy)
-
 
 ## Modèle vue contrôleur
 
@@ -27,3 +25,5 @@ On va diviser l’application finale en 3 parties:
 - L’interface utilisateur (Vue)
 
 - La logique de contrôle (Contrôleur)
+
+## [Strategy](https://github.com/alexisMariotti/wiki_design_patterns/wiki/strategy)
