@@ -37,5 +37,8 @@ Il va entraîner des fonctions dans le modèle qui va évoluer, il prévient alo
 
 Il donne donc les ordres au modèle ou à la vue, c'est lui qui dirige dans l'Application.
 
+### Explication d'un Code en Modèle Vue Contrôleur
 
-### Pseudo Code
+On crée une classe MesureLongueur qui a pour attribut un entier longueur en cm; et des fonctions getLongueurEnPouce(), getLongueurEnMiles(),c'est notre modèle.
+
+On crée une vue sur une page HTML qui comprend un champ de saisie, différent boutons auquel on associe une méthode post qui déclenche elle même une méthode java qui va convertir la valeur à l'aide des fonctions du modèle, en fonction du libellé du bouton cliqué(taille en Pouce, taille en miles).
