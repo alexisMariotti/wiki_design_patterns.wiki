@@ -15,3 +15,7 @@ On va diviser l’application finale en 3 parties:
 - L’interface utilisateur (Vue)
 
 - La logique de contrôle (Contrôleur)
+
+
+
+### Pseudo Code
