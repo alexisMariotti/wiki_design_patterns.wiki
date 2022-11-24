@@ -3,11 +3,7 @@ couccousjh
 
 
 
-## Salut
->jdjdjdjsjsj
-
-**sdd**
-
+# Presentation of two Design Patterns
 
 
 
