@@ -23,6 +23,7 @@ Il contient les données, et les fonctionnalités associées aux données(les r�
 
 #### La Vue
 
+La vue va servir "d'interface" pour l'utilisateur afin de lui permettre d'afficher les données du modèle et de recevoir les instructions de l'utilisateur qui seront ensuite transmises au contrôleur
 
 #### Le contrôleur
 
