@@ -18,6 +18,9 @@ On va diviser l’application finale en 3 parties:
 
 #### Le Modèle 
 
+Il contient les données, et les fonctionnalités associées aux données(les récupérer, en ajouter, en sélectionner).
+
+
 #### La Vue
 
 #### Le contrôleur
