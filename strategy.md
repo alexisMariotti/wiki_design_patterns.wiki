@@ -12,4 +12,4 @@ De plus, cette manière de coder **viole le principe de responsabilité** unique
 
 ## Solution
 
-![Uml strategie](/Images/strategy_pattern_uml_diagram.jpg)
+![Uml strategie](./Images/strategy_pattern_uml_diagram.jpg)
