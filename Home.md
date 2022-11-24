@@ -1,16 +1,15 @@
-Welcome to the wiki_design_patterns wiki!
-couccousjh
-
-<<<<<<< HEAD
-s
+# Présentation de deux Design Patterns :
 
 
-# Presentation of two Design Patterns
+## [Modèle vue contrôleur](https://github.com/alexisMariotti/wiki_design_patterns/wiki/Mod%C3%A8le-Vue-Contr%C3%B4leur)
+## [Stratégie](https://github.com/alexisMariotti/wiki_design_patterns/wiki/strategy)
 
 
+### Sources
 
-## [Strategy](https://github.com/alexisMariotti/wiki_design_patterns/wiki/strategy)
 
+### A Propos
 
-## Modèle vue contrôleur :
->>>>>>> 8b60cf4930788d7a805069b064f81d4ca0a389f5
+Nous sommes un groupe d'étudiant de deuxième année de BUT Informatique à l'IUT Gaston Berger d'Aix en Provence,
+
+Nous vous présentons deux designs patterns, le [Modèle vue contrôleur](https://github.com/alexisMariotti/wiki_design_patterns/wiki/Mod%C3%A8le-Vue-Contr%C3%B4leur) et la [Stratégie](https://github.com/alexisMariotti/wiki_design_patterns/wiki/strategy)

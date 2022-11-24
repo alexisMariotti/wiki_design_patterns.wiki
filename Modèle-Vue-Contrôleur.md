@@ -1,0 +1,40 @@
+# Modèle vue contrôleur
+
+
+## Problème
+
+On cherche à synchroniser les données stockées avec ce que l'utilisateur voit en fonction des requêtes qu'il déclenche par ses actions.
+On essai donc de produire quelque chose de rapide, avec une vitesse de communication optimale entre le [Modèle](#LeModèle), la [Vue](#LaVue), et le [Contrôleur](#LeContrôleur), pour que l'utilisateur ne se heurte pas a des problèmes de latence et autre.
+
+
+## Solution
+
+On va diviser l’application finale en 3 parties:
+
+- Le modèle de données (Modèle)
+
+- L’interface utilisateur (Vue)
+
+- La logique de contrôle (Contrôleur)
+
+### Le Modèle 
+
+Il contient les données, et les fonctionnalités associées aux données(les récupérer, en ajouter, en sélectionner).
+
+Il a donc un rôle de stockage de données et de fonctions.
+
+
+### La Vue
+
+La vue va servir "d'interface" pour l'utilisateur afin de lui permettre d'afficher les données du modèle et de recevoir les instructions de l'utilisateur qui seront ensuite transmises au contrôleur
+
+### Le Contrôleur
+
+Le contrôleur est une sorte d’écouteur événements souhaités par l’utilisateur, il va donc servir de passerelle entre la vue et le modèle.
+
+Il va entraîner des fonctions dans le modèle qui va évoluer, il prévient alors la vue de se mettre à jour.
+
+Il donne donc les ordres au modèle ou à la vue, c'est lui qui dirige dans l'Application.
+
+
+### Pseudo Code
