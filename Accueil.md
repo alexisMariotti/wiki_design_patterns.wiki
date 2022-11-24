@@ -12,6 +12,7 @@ Welcome to the wiki_design_patterns wiki!
 
 ### Sources
 
+schéma du modèle vue contrôleur : https://perso.telecom-paristech.fr/hudry/coursJava/interSwing/boutons5.html
 
 ### A Propos
 
