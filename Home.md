@@ -15,5 +15,5 @@ Welcome to the wiki_design_patterns wiki!
 
 ### A Propos
 
-Nous sommes un groupe d'étudiant de 
+Nous sommes un groupe d'étudiant de deuxième année de BUT Informatique à l'IUT Gaston Berger d'Aix en Provence
 
