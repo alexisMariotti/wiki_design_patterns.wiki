@@ -8,7 +8,9 @@
 ### Sources
 
 schéma du design pattern modèle vue contrôleur : https://perso.telecom-paristech.fr/hudry/coursJava/interSwing/boutons5.html <br>
-schéma du design pattern strategie : https://www.tutorialspoint.com/design_pattern/strategy_pattern.htm
+second schéma du design pattern modèle vue contrôleur : https://fr.wikipedia.org/wiki/Mod%C3%A8le-vue-contr%C3%B4leur <br>
+schéma du design pattern strategie : https://www.tutorialspoint.com/design_pattern/strategy_pattern.html 
+
 
 
 ### A Propos
