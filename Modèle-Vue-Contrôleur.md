@@ -42,3 +42,9 @@ Il donne donc les ordres au modèle ou à la vue, c'est lui qui dirige dans l'Ap
 On crée une classe MesureLongueur qui a pour attribut un entier longueur en cm; et des fonctions getLongueurEnPouce(), getLongueurEnMiles(),c'est notre modèle.
 
 On crée une vue sur une page HTML qui comprend un champ de saisie, différent boutons auquel on associe une méthode post qui déclenche elle même une méthode java qui va convertir la valeur à l'aide des fonctions du modèle, en fonction du libellé du bouton cliqué(taille en Pouce, taille en miles).
+
+Le déclencheur est donc la méthode doPost() ou doGet() et applique selon les cas une fonction du modèle.
+
+Le déclencheur va permettre de changer la vue, le navigateur va charger une nouvelle page avec la vue modifiée.
+
+
