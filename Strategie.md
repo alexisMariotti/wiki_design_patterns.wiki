@@ -48,7 +48,7 @@ public interface PaiementStrategy {
 
 Les classes PayByCrediCard et PayInCash qui sont toutes deux des méthodes de paiement différentes mais qui implémentent l'interface PaiementStrategy.
 
-```
+```java
 package strategy_demo;
 
 public class PayByCreditCard implements PaiementStrategy{
@@ -68,7 +68,7 @@ public class PayByCreditCard implements PaiementStrategy{
 }
 ```
 
-```
+```java
 package strategy_demo;
 
 public class PayInCash implements PaiementStrategy{
@@ -81,7 +81,7 @@ public class PayInCash implements PaiementStrategy{
 
 La classe Product qui représente le produit à vendre.
 
-```
+```java
 package strategy_demo;
 
 public class Product {
@@ -113,7 +113,7 @@ public class Product {
 
 La classe Context qui à pour attribut une PaiementStrategy et qui possède une méthode pour l'exécuter.
 
-```
+```java
 package strategy_demo;
 
 public class Context {
@@ -131,7 +131,7 @@ public class Context {
 
 La classe Main qui crée un contexte, et utilise les 2 méthodes de paiement.
 
-```
+```java
 package strategy_demo;
 
 public class Main {
