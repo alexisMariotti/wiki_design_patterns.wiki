@@ -1,3 +1,5 @@
+<img src="https://perso.telecom-paristech.fr/hudry/coursJava/interSwing/MVC.jpg" width="550"/>
+
 # Modèle vue contrôleur
 
 
