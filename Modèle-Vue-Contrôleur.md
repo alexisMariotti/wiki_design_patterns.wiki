@@ -10,12 +10,17 @@ On cherche à synchroniser les données stockées avec ce que l'utilisateur voit
 
 On va diviser l’application finale en 3 parties:
 
-- Le modèle de données, qui contient les données et les fonctionnalités qui leur sont associées, à savoir les modifier, les récupérer ou encore les sélectionner (Modèle)
+- Le modèle de données (Modèle)
 
 - L’interface utilisateur (Vue)
 
 - La logique de contrôle (Contrôleur)
 
+#### Le Modèle 
+
+#### La Vue
+
+#### Le contrôleur
 
 
 ### Pseudo Code
