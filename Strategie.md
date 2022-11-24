@@ -30,3 +30,121 @@ Ainsi, la modification d’une méthode est **rapide** et les bugs sont **limit�
 
 Pour revenir sur **l’exemple du GPS**, pour répondre au problème du programme trop grand et trop complexe, on peut utiliser le modèle de conception stratégie. On va donc séparer chaque moyen de transport, ainsi chaque moyen de transport correspondra à un algorithme. Quand l'utilisateur choisira par exemple le vélo, alors la stratégie du vélo sera appelée et exécutée. Cela évite donc tous les problèmes de complexité, puisqu’il y aura juste plusieurs moyennement complexes, au lieu d’un gros algorithme très complexe qui peut faire des choses qu’on ne lui demande même pas.  
 </span>
+
+## Exemple
+
+Pour mieux illustrer, voici un exemple de code, ici on à 2 méthodes de paiement pour acheter un produit :
+
+L'interface PaiementStrategy qui fixe l'entête de la méthode pour payer.
+
+```
+package strategy_demo;
+
+public interface PaiementStrategy {
+    public abstract void pay(int amount);
+}
+
+```
+
+Les classes PayByCrediCard et PayInCash qui sont toutes deux des méthodes de paiement différentes mais qui implémentent l'interface PaiementStrategy.
+
+```
+package strategy_demo;
+
+public class PayByCreditCard implements PaiementStrategy{
+    private String cardNumber;
+    private int cardCode;
+
+    public PayByCreditCard(String cardNumber, int cardCode) {
+        this.cardNumber = cardNumber;
+        this.cardCode = cardCode;
+    }
+
+    @Override
+    public void pay(int amount) {
+        System.out.println("You just paid an amount of " + amount + " euros with a credit card");
+    }
+
+}
+```
+
+```
+package strategy_demo;
+
+public class PayInCash implements PaiementStrategy{
+    @Override
+    public void pay(int amount) {
+        System.out.println("You just paid an amount of " + amount + " euros in cash");
+    }
+}
+```
+
+La classe Product qui représente le produit à vendre.
+
+```
+package strategy_demo;
+
+public class Product {
+    private String name;
+    private int price;
+
+    public Product(String name, int price) {
+        this.name = name;
+        this.price = price;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public int getPrice() {
+        return price;
+    }
+
+    @Override
+    public String toString() {
+        return "Product{" +
+                "name='" + name + '\'' +
+                ", price=" + price +
+                '}';
+    }
+}
+```
+
+La classe Context qui à pour attribut une PaiementStrategy et qui possède une méthode pour l'exécuter.
+
+```
+package strategy_demo;
+
+public class Context {
+    PaiementStrategy paiementStrategy;
+
+    public void setPaiementStrategy(PaiementStrategy paiementStrategy) {
+        this.paiementStrategy = paiementStrategy;
+    }
+
+    public void pay(int amount) {
+        paiementStrategy.pay(amount);
+    }
+}
+```
+
+La classe Main qui crée un contexte, et utilise les 2 méthodes de paiement.
+
+```
+package strategy_demo;
+
+public class Main {
+    public static void main(String[] args) {
+        Product awesome_keyboard = new Product("Awesome keyboard", 30);
+        Context context = new Context();
+
+        context.setPaiementStrategy(new PayInCash());
+        context.pay(awesome_keyboard.getPrice());
+        context.setPaiementStrategy(new PayByCreditCard("54656516876", 1234));
+        context.pay(awesome_keyboard.getPrice());
+    }
+}
+```
+
+Vous trouverez le projet InteliJ de cet exemple dans le code du dépôt git.
