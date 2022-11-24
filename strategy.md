@@ -11,15 +11,21 @@ Mais à force d'**agrandir** mon programme, il va devenir **très lent et peu li
 
 ## Solution
 
-Pour résoudre ce problème, nous pouvons utiliser le modèle de **conception de stratégie**. Ce dernier est un patron de comportement.
+<span style='text-align: justify;'>
 
-Definition :
-Un patron de comportement a pour objectif de répartir, entre chaque objet, une responsabilité.
+Pour résoudre ce problème, nous pouvons utiliser le modèle de **conception de stratégie**. Ce dernier est un patron de conception de type comportement.
 
+<u>Definition</u> :
+Un **patron comportemental** a pour objectif de répartir, entre chaque objet, une responsabilité.
 
 Stratégie propose de créer une interface “Stratégie” dans laquelle plusieurs **méthodes** sont déclarées. Ces méthodes sont implémentées différemment dans des **classes concrètes**.
 
-Afin de faire appel à une des méthodes, on utilise une classe "Context". Celle-ci prend en entrée une classe concrète et permet l'exécution de la méthode Stratégie.
+Afin de faire appel à une des méthodes, on utilise une classe "Context". Celle-ci fait appel à une classe concrète et permet l'exécution de la méthode Stratégie.
 De ce fait, à chaque fois, une méthode sera liée à une instance d’une classe Contexte.
 
-Ainsi, la modification d’une méthode (comportement) est rapide et les bugs sont limités.
+Ainsi, la modification d’une méthode est **rapide** et les bugs sont **limités**.
+
+![Uml strategie](./Images/strategy_pattern_uml_diagram.jpg)
+
+Pour revenir sur **l’exemple du GPS**, pour répondre au problème du programme trop grand et trop complexe, on peut utiliser le modèle de conception stratégie. On va donc séparer chaque moyen de transport, ainsi chaque moyen de transport correspondra à un algorithme. Quand l'utilisateur choisira par exemple le vélo, alors la stratégie du vélo sera appelée et exécutée. Cela évite donc tous les problèmes de complexité, puisqu’il y aura juste plusieurs moyennement complexes, au lieu d’un gros algorithme très complexe qui peut faire des choses qu’on ne lui demande même pas.  
+</span>
