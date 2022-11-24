@@ -3,7 +3,7 @@
 
 ### Problème
 
-On cherche à synchroniser les données stockées avec ce que l'utilisateur voit en fonction des requêtes qu'il déclenche
+On cherche à synchroniser les données stockées avec ce que l'utilisateur voit en fonction des requêtes qu'il déclenche par ses actions
 
 
 ### Solution
