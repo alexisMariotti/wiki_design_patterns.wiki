@@ -1,13 +1,19 @@
 Welcome to the wiki_design_patterns wiki!
-couccousjh
 
 
-
-# Presentation of two Design Patterns
-
+# Présentation de deux Design Patterns : 
 
 
-## [Strategy](https://github.com/alexisMariotti/wiki_design_patterns/wiki/strategy)
+## [Modèle vue contrôleur](https://github.com/alexisMariotti/wiki_design_patterns/wiki/Mod%C3%A8le-Vue-Contr%C3%B4leur)
 
 
-## Modèle vue contrôleur :
+## [Stratégie](https://github.com/alexisMariotti/wiki_design_patterns/wiki/strategy)
+
+
+### Sources
+
+
+### A Propos
+
+Nous sommes un groupe d'étudiant de deuxième année de BUT Informatique à l'IUT Gaston Berger d'Aix en Provence
+
