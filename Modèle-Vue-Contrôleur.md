@@ -1,12 +1,12 @@
-## Modèle vue contrôleur
+# Modèle vue contrôleur
 
 
-### Problème
+## Problème
 
 On cherche à synchroniser les données stockées avec ce que l'utilisateur voit en fonction des requêtes qu'il déclenche par ses actions
 
 
-### Solution
+## Solution
 
 On va diviser l’application finale en 3 parties:
 
@@ -16,14 +16,24 @@ On va diviser l’application finale en 3 parties:
 
 - La logique de contrôle (Contrôleur)
 
-#### Le Modèle 
+### Le Modèle 
 
 Il contient les données, et les fonctionnalités associées aux données(les récupérer, en ajouter, en sélectionner).
 
+Il a donc un rôle de stockage de données et de fonctions.
 
-#### La Vue
 
-#### Le contrôleur
+### La Vue
+
+La vue va servir "d'interface" pour l'utilisateur afin de lui permettre d'afficher les données du modèle et de recevoir les instructions de l'utilisateur qui seront ensuite transmises au contrôleur
+
+### Le contrôleur
+
+Le contrôleur est une sorte d’écouteur événements souhaités par l’utilisateur, il va donc servir de passerelle entre la vue et le modèle.
+
+Il va entraîner des fonctions dans le modèle qui va évoluer, il prévient alors la vue de se mettre à jour.
+
+Il donne donc les ordres au modèle ou à la vue, c'est lui qui dirige dans l'Application.
 
 
 ### Pseudo Code
