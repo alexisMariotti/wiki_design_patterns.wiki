@@ -23,7 +23,11 @@ Il contient les données, et les fonctionnalités associées aux données(les r�
 
 #### La Vue
 
+
 #### Le contrôleur
+
+Le contrôleur est une sorte d’écouteur d’évènements souhaités par l’utilisateur, il va donc servir de passerelle entre la vue et le modèle, il va entraîner des fonctions dans le modèle qui va évoluer, il prévient alors la vue de se mettre à jour.
+Il donne donc les ordres au modèle ou à la vue
 
 
 ### Pseudo Code
