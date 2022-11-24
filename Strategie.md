@@ -26,7 +26,7 @@ De ce fait, à chaque fois, une méthode sera liée à une instance d’une clas
 
 Ainsi, la modification d’une méthode est **rapide** et les bugs sont **limités**.
 
-![Uml strategie](./Images/strategy_pattern_uml_diagram.jpg)
+![Uml strategie](./Images/strategy_pattern_uml_diagram.png)
 
 Pour revenir sur **l’exemple du GPS**, pour répondre au problème du programme trop grand et trop complexe, on peut utiliser le modèle de conception stratégie. On va donc séparer chaque moyen de transport, ainsi chaque moyen de transport correspondra à un algorithme. Quand l'utilisateur choisira par exemple le vélo, alors la stratégie du vélo sera appelée et exécutée. Cela évite donc tous les problèmes de complexité, puisqu’il y aura juste plusieurs moyennement complexes, au lieu d’un gros algorithme très complexe qui peut faire des choses qu’on ne lui demande même pas.  
 </span>
