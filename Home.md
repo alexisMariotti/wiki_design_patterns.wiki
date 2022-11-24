@@ -2,7 +2,7 @@
 
 
 ## [Modèle vue contrôleur](https://github.com/alexisMariotti/wiki_design_patterns/wiki/Mod%C3%A8le-Vue-Contr%C3%B4leur)
-## [Stratégie](https://github.com/alexisMariotti/wiki_design_patterns/wiki/strategy)
+## [Stratégie](https://github.com/alexisMariotti/wiki_design_patterns/wiki/Strategie)
 
 
 ### Sources
