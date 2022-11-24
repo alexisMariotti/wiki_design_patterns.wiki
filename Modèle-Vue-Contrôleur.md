@@ -27,8 +27,11 @@ La vue va servir "d'interface" pour l'utilisateur afin de lui permettre d'affich
 
 #### Le contrôleur
 
-Le contrôleur est une sorte d’écouteur d’évènements souhaités par l’utilisateur, il va donc servir de passerelle entre la vue et le modèle, il va entraîner des fonctions dans le modèle qui va évoluer, il prévient alors la vue de se mettre à jour.
-Il donne donc les ordres au modèle ou à la vue
+Le contrôleur est une sorte d’écouteur événements souhaités par l’utilisateur, il va donc servir de passerelle entre la vue et le modèle.
+
+Il va entraîner des fonctions dans le modèle qui va évoluer, il prévient alors la vue de se mettre à jour.
+
+Il donne donc les ordres au modèle ou à la vue, c'est lui qui dirige dans l'Application.
 
 
 ### Pseudo Code
