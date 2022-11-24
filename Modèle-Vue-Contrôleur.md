@@ -20,6 +20,8 @@ On va diviser l’application finale en 3 parties:
 
 Il contient les données, et les fonctionnalités associées aux données(les récupérer, en ajouter, en sélectionner).
 
+Il a donc un rôle de stockage de données et de fonctions.
+
 
 #### La Vue
 
