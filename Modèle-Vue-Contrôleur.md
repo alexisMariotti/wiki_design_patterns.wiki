@@ -3,7 +3,8 @@
 
 ## Problème
 
-On cherche à synchroniser les données stockées avec ce que l'utilisateur voit en fonction des requêtes qu'il déclenche par ses actions
+On cherche à synchroniser les données stockées avec ce que l'utilisateur voit en fonction des requêtes qu'il déclenche par ses actions.
+On essai donc de produire quelque chose de rapide, avec une vitesse de communication optimale entre le [Modèle](#LeModèle), la [Vue](#LaVue), et le [Contrôleur](#LeContrôleur), pour que l'utilisateur ne se heurte pas a des problèmes de latence et autre.
 
 
 ## Solution
@@ -27,7 +28,7 @@ Il a donc un rôle de stockage de données et de fonctions.
 
 La vue va servir "d'interface" pour l'utilisateur afin de lui permettre d'afficher les données du modèle et de recevoir les instructions de l'utilisateur qui seront ensuite transmises au contrôleur
 
-### Le contrôleur
+### Le Contrôleur
 
 Le contrôleur est une sorte d’écouteur événements souhaités par l’utilisateur, il va donc servir de passerelle entre la vue et le modèle.
 
