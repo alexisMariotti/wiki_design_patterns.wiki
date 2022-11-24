@@ -7,7 +7,8 @@
 
 ### Sources
 
-schéma du modèle vue contrôleur : https://perso.telecom-paristech.fr/hudry/coursJava/interSwing/boutons5.html
+schéma du design pattern modèle vue contrôleur : https://perso.telecom-paristech.fr/hudry/coursJava/interSwing/boutons5.html
+schéma du design pattern strategie : https://www.tutorialspoint.com/design_pattern/strategy_pattern.htm
 
 
 ### A Propos
