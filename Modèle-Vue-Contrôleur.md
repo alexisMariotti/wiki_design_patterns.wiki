@@ -27,7 +27,7 @@ Il a donc un rôle de stockage de données et de fonctions.
 
 ### La Vue
 
-La vue va servir "d'interface" pour l'utilisateur afin de lui permettre d'afficher les données du modèle et de recevoir les instructions de l'utilisateur qui seront ensuite transmises au contrôleur
+La vue va servir "d'interface" pour l'utilisateur afin de lui permettre d'afficher les données du modèle et de recevoir les instructions de l'utilisateur qui seront ensuite transmises au contrôleur.
 
 ### Le Contrôleur
 
