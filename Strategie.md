@@ -16,7 +16,7 @@ De plus, cette manière de coder **viole le principe de responsabilité** unique
 
 Pour résoudre ce problème, nous pouvons utiliser le modèle de **conception de stratégie**. Ce dernier est un patron de conception de type comportement.
 
-<u>Definition</u> :
+<u>Définition</u> :
 Un **patron comportemental** a pour objectif de répartir, entre chaque objet, une responsabilité.
 
 Stratégie propose de créer une interface “Stratégie” dans laquelle plusieurs **méthodes** sont déclarées. Ces méthodes sont implémentées différemment dans des **classes concrètes**.
