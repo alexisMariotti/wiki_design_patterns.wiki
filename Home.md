@@ -5,19 +5,11 @@ couccousjh
 s
 
 
-## Salut
->jdjdjdjsjsj
-
-**sdd**
+# Presentation of two Design Patterns
 
 
 
-
-
-
-
-
-
+## [Strategy](https://github.com/alexisMariotti/wiki_design_patterns/wiki/strategy)
 
 
 ## Modèle vue contrôleur :
