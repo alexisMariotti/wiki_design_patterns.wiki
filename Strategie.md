@@ -37,7 +37,7 @@ Pour mieux illustrer, voici un exemple de code, ici on à 2 méthodes de paiemen
 
 L'interface PaiementStrategy qui fixe l'entête de la méthode pour payer.
 
-```
+```java
 package strategy_demo;
 
 public interface PaiementStrategy {
