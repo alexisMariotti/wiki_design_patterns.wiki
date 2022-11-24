@@ -11,11 +11,7 @@ couccousjh
 
 
 
-
-
-
-
-
+## [Strategy](https://github.com/alexisMariotti/wiki_design_patterns/wiki/strategy)
 
 
 ## Modèle vue contrôleur :
